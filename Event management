@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Events</title>
+        <link rel="icon" href="img/date.png">
+    </head>
+
+    <body bgcolor="black" style="color: white;">
+        <center> <h1>Upcoming evevts📅 </h1> 
+        <p>Don't Miss any of your important events. Stay updated</p>
+        </center>
+        <hr>
+        <p> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Veritatis voluptatem provident, assumenda, sed nostrum quae est ratione doloremque quibusdam voluptas soluta odio! Dolorum libero excepturi dolore accusantium saepe quas voluptatum laudantium officia nesciunt tenetur temporibus voluptatem voluptate, nam tempore consectetur. Optio maiores excepturi totam! Fugiat omnis temporibus nam, voluptas repellat consequuntur, voluptate in sapiente ipsa perspiciatis ea nesciunt reprehenderit illum, magni eveniet quaerat adipisci quia possimus ad maxime incidunt officia quos dolores consectetur? Fugit, ad esse repellat magnam repellendus qui, deleniti dolore saepe cum animi corporis nam id deserunt praesentium aliquam ex illum. Labore ipsum saepe nesciunt sequi ad nemo.</p>
+        <center><img src="img/event1.png" alt="Event template">
+        
+        <h1>Photo Gallery Event</h1>
+        <h2>Free entry|Free Food|Pets are Not Allowed</h2>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus molestias enim dolores dignissimos magni a fugit alias, cupiditate, fuga facilis, quas ab! Illum autem, debitis atque adipisci, recusandae sunt voluptas excepturi laborum pariatur reprehenderit rerum quas quam minima voluptatibus magni accusamus dolorum. Facere odit tenetur accusantium vel laudantium optio illum!
+        </center>
+
+        <center>
+            <img src="img/event2.png" alt="Event template 2">
+            <h1><a href="https://www.myntra.com/">Fashion Store</a> </h1>
+
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit dignissimos, minima a reiciendis illum nesciunt iusto explicabo perspiciatis sapiente cupiditate.</p>
+            <hr>
+            <h1>Contact<h1> 
+            <h2>+94 076543219| eventcollab@gmail.com</h2>
+            <p>9th street Avenue Park, Trichy, 70008</p>
+
+
+        </center>
+
+
+
+    </body>
+</html>
